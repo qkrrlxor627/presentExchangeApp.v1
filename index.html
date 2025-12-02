@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- 이 문서는 HTML5 문서임을 선언해주는 표준 태그 -->
+    <title>선물 카드 열기</title>
+    <!-- 문서의 문자 인코딩을 UTF-8로 설정 (한글 깨지지 않게) -->
+    <meta charset="UTF-8" />
+    <!-- 외부 CSS 파일(styles.css) 연결 -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- 메인 페이지를 담고 있는 큰 컨테이너 -->
+    <div class="main-page" id="mainPage">
+      <!-- 큰 제목 -->
+      <h1 class="title">Presents</h1>
+      <!-- 작은 제목 -->
+      <p class="subtitle">Check Special Christmas Presents</p>
+
+      <!-- 선물 목록을 담는 컨테이너 -->
+      <div class="gifts-container">
+        <!-- 첫 번째 선물 카드 -->
+        <div class="gift-card">
+          <!-- 선물 아이콘 영역 -->
+          <div class="gift-icon">
+            <!-- 데이터 URI로 된 SVG 이미지 (선물 상자 모양) -->
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b46c1'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7'%3E%3C/path%3E%3C/svg%3E"
+              alt="선물 아이콘"
+            />
+          </div>
+          <!-- 선물 제목 -->
+          <h3 class="gift-title">Question1</h3>
+          <!-- 선물 설명 -->
+          <p class="gift-description"></p>
+          <!-- 선물 확인 버튼 (클릭 시 startAnimation(1) 함수 실행) -->
+          <button class="check-button" onclick="startAnimation(1)">
+            Check Present
+          </button>
+        </div>
+
+        <!-- 두 번째 선물 카드 -->
+        <div class="gift-card">
+          <div class="gift-icon">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b46c1'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7'%3E%3C/path%3E%3C/svg%3E"
+              alt="선물 아이콘"
+            />
+          </div>
+          <h3 class="gift-title">Question2</h3>
+          <p class="gift-description"></p>
+          <button class="check-button" onclick="startAnimation(2)">
+            Check Present
+          </button>
+        </div>
+
+        <!-- 세 번째 선물 카드 -->
+        <div class="gift-card">
+          <div class="gift-icon">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b46c1'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7'%3E%3C/path%3E%3C/svg%3E"
+              alt="선물 아이콘"
+            />
+          </div>
+          <h3 class="gift-title">Question3</h3>
+          <p class="gift-description"></p>
+          <button class="check-button" onclick="startAnimation(3)">
+            Check Present
+          </button>
+        </div>
+
+        <!-- 네 번째 선물 카드 -->
+        <div class="gift-card">
+          <div class="gift-icon">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b46c1'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7'%3E%3C/path%3E%3C/svg%3E"
+              alt="선물 아이콘"
+            />
+          </div>
+          <h3 class="gift-title">Next Year</h3>
+          <p class="gift-description">Sweet Delight!</p>
+          <button class="check-button" onclick="startAnimation(4)">
+            Check Present
+          </button>
+        </div>
+
+        <!-- 다섯 번째 선물 카드 -->
+        <div class="gift-card">
+          <div class="gift-icon">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b46c1'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7'%3E%3C/path%3E%3C/svg%3E"
+              alt="선물 아이콘"
+            />
+          </div>
+          <h3 class="gift-title">Next Year</h3>
+          <p class="gift-description">Tasty Time!</p>
+          <button class="check-button" onclick="startAnimation(5)">
+            Check Present
+          </button>
+        </div>
+
+        <!-- 여섯 번째 선물 카드 -->
+        <div class="gift-card">
+          <div class="gift-icon">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b46c1'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7'%3E%3C/path%3E%3C/svg%3E"
+              alt="선물 아이콘"
+            />
+          </div>
+          <h3 class="gift-title">Next Year</h3>
+          <p class="gift-description">Sweet Dream!</p>
+          <button class="check-button" onclick="startAnimation(6)">
+            Check Present
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 선물을 클릭하면 등장하는 애니메이션 페이지 -->
+    <div class="animation-page" id="animationPage">
+      <!-- 물결(파도) 효과를 내는 3개의 wave div -->
+      <div class="wave"></div>
+      <div class="wave wave-2"></div>
+      <div class="wave wave-3"></div>
+
+      <!-- 국기 표시 영역 -->
+      <div class="flag" id="flag">
+        <!-- 한국 국기 이미지 -->
+        <img src="images/korea_flag.jpeg" alt="Korean Flag" />
+      </div>
+
+      <!-- 선물 열었을 때 나올 글자(메시지)를 표시하는 영역 -->
+      <div class="reveal-text" id="revealText"></div>
+      <!-- 실제 상품(또는 결과) 카드가 표시될 영역 -->
+      <div class="product-card" id="productCard"></div>
+      <!-- 뒤로 가는 버튼 (클릭 시 goBack() 함수 실행) -->
+      <button class="back-button" id="backButton" onclick="goBack()">
+        Back
+      </button>
+    </div>
+
+    <!-- 자바스크립트 기능을 담은 외부 파일 script.js 연결 -->
+    <script src="script.js"></script>
+  </body>
+</html>
